@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'product.dart';
 
 class CartManager extends ChangeNotifier {
@@ -18,7 +18,7 @@ class CartManager extends ChangeNotifier {
       _items[lamp] = 1;
       _items[chair] = 1;
     } catch (_) {
-      // Fallback if not found
+      
     }
   }
 
@@ -98,3 +98,4 @@ class CartManager extends ChangeNotifier {
     return count;
   }
 }
+

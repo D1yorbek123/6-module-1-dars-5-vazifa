@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'product_list_screen.dart';
 
 class FacebookLoginScreen extends StatefulWidget {
@@ -16,14 +16,14 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
       _isLoading = true;
     });
 
-    // Simulate network delay for OAuth login
+    
     Future.delayed(const Duration(milliseconds: 1500), () {
       if (mounted) {
         setState(() {
           _isLoading = false;
         });
 
-        // Show successful login message
+        
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: const Row(
@@ -41,7 +41,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
           ),
         );
 
-        // Clear stack and push product list screen
+        
         Navigator.pushAndRemoveUntil(
           context,
           MaterialPageRoute(builder: (_) => const ProductListScreen()),
@@ -58,7 +58,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
       body: SafeArea(
         child: Column(
           children: [
-            // 1. Mock Browser Header (Address bar and Cancel button)
+            
             Container(
               height: 56,
               padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -82,7 +82,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                     ),
                   ),
                   const Spacer(),
-                  // Address Bar
+                  
                   Container(
                     width: 180,
                     height: 36,
@@ -112,19 +112,19 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                     ),
                   ),
                   const Spacer(),
-                  const SizedBox(width: 50), // Balance the cancel button width
+                  const SizedBox(width: 50), 
                 ],
               ),
             ),
 
-            // 2. Facebook Header Banner
+            
             Container(
               height: 50,
               color: const Color(0xFF3B5998),
               padding: const EdgeInsets.symmetric(horizontal: 16),
               child: Row(
                 children: [
-                  // Classic Facebook Square Icon
+                  
                   Container(
                     width: 28,
                     height: 28,
@@ -156,7 +156,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
               ),
             ),
 
-            // 3. Web Page Content
+            
             Expanded(
               child: _isLoading
                   ? const Center(
@@ -171,7 +171,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                         children: [
                           const SizedBox(height: 60),
 
-                          // ShopIn App Logo in browser
+                          
                           Container(
                             width: 80,
                             height: 80,
@@ -192,7 +192,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                           ),
                           const SizedBox(height: 40),
 
-                          // Authorization Text
+                          
                           const Text(
                             'Shopin will receive',
                             style: TextStyle(
@@ -211,7 +211,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                           ),
                           const SizedBox(height: 100),
 
-                          // Continue Button (Facebook blue)
+                          
                           SizedBox(
                             width: double.infinity,
                             height: 48,
@@ -236,7 +236,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                           ),
                           const SizedBox(height: 16),
 
-                          // Cancel Button
+                          
                           GestureDetector(
                             onTap: () => Navigator.pop(context),
                             child: const Padding(
@@ -253,7 +253,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                           ),
                           const SizedBox(height: 60),
 
-                          // Disclaimer lock row
+                          
                           Row(
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
@@ -278,7 +278,7 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
                     ),
             ),
 
-            // 4. Browser Bottom Bar (Nav arrows, reload, share)
+            
             Container(
               height: 50,
               decoration: const BoxDecoration(
@@ -340,3 +340,4 @@ class _FacebookLoginScreenState extends State<FacebookLoginScreen> {
     );
   }
 }
+

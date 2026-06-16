@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import '../models/checkout_manager.dart';
 import 'payment_method_screen.dart';
 
@@ -68,7 +68,7 @@ class _ShippingAddressScreenState extends State<ShippingAddressScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Back Button Row
+            
             Padding(
               padding: const EdgeInsets.only(left: 8, top: 8),
               child: TextButton.icon(
@@ -89,7 +89,7 @@ class _ShippingAddressScreenState extends State<ShippingAddressScreen> {
               ),
             ),
 
-            // Screen Title
+            
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 24),
               child: Text(
@@ -103,7 +103,7 @@ class _ShippingAddressScreenState extends State<ShippingAddressScreen> {
             ),
             const SizedBox(height: 24),
 
-            // Form Fields Scrollable Area
+            
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.symmetric(horizontal: 24),
@@ -150,7 +150,7 @@ class _ShippingAddressScreenState extends State<ShippingAddressScreen> {
               ),
             ),
 
-            // Footer Button
+            
             Padding(
               padding: const EdgeInsets.all(24),
               child: SizedBox(
@@ -233,3 +233,4 @@ class _ShippingAddressScreenState extends State<ShippingAddressScreen> {
     );
   }
 }
+

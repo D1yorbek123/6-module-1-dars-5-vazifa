@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import '../models/checkout_manager.dart';
 import 'checkout_screen.dart';
 
@@ -74,7 +74,7 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Back Button Row
+            
             Padding(
               padding: const EdgeInsets.only(left: 8, top: 8),
               child: TextButton.icon(
@@ -95,7 +95,7 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
               ),
             ),
 
-            // Screen Title
+            
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 24),
               child: Text(
@@ -109,14 +109,14 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
             ),
             const SizedBox(height: 24),
 
-            // Main Content Area
+            
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.symmetric(horizontal: 24),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    // Payment Selector cards row
+                    
                     Row(
                       children: [
                         Expanded(
@@ -225,7 +225,7 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
                     ),
                     const SizedBox(height: 32),
 
-                    // Inputs
+                    
                     _buildInputField(
                       label: 'Name',
                       controller: _nameController,
@@ -249,7 +249,7 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
                     ),
                     const SizedBox(height: 32),
 
-                    // Checkbox Row
+                    
                     GestureDetector(
                       onTap: () {
                         setState(() {
@@ -300,7 +300,7 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
               ),
             ),
 
-            // Footer Button
+            
             Padding(
               padding: const EdgeInsets.all(24),
               child: SizedBox(
@@ -413,3 +413,4 @@ class _PaymentMethodScreenState extends State<PaymentMethodScreen> {
     );
   }
 }
+

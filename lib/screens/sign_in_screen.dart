@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'sign_up_screen.dart';
 import 'facebook_login_screen.dart';
 import 'product_list_screen.dart';
@@ -26,7 +26,7 @@ class _SignInScreenState extends State<SignInScreen> {
 
   void _handleSignIn() {
     if (_formKey.currentState!.validate()) {
-      // Mock successful login
+      
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: const Row(
@@ -44,7 +44,7 @@ class _SignInScreenState extends State<SignInScreen> {
         ),
       );
 
-      // Navigate to product list
+      
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (_) => const ProductListScreen()),
@@ -72,7 +72,7 @@ class _SignInScreenState extends State<SignInScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           const SizedBox(height: 60),
-                          // Title
+                          
                           const Text(
                             'Sign In',
                             style: TextStyle(
@@ -84,7 +84,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           ),
                           const SizedBox(height: 50),
 
-                          // Email Field
+                          
                           const Text(
                             'Email',
                             style: TextStyle(
@@ -151,7 +151,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           ),
                           const SizedBox(height: 36),
 
-                          // Password Field
+                          
                           const Text(
                             'Password',
                             style: TextStyle(
@@ -232,7 +232,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           ),
                           const SizedBox(height: 48),
 
-                          // Sign In Button
+                          
                           SizedBox(
                             width: double.infinity,
                             height: 56,
@@ -257,7 +257,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           ),
                           const SizedBox(height: 16),
 
-                          // Sign In With Facebook Button
+                          
                           SizedBox(
                             width: double.infinity,
                             height: 56,
@@ -292,7 +292,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           ),
                           const SizedBox(height: 24),
 
-                          // Navigation to Sign Up
+                          
                           Row(
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
@@ -327,7 +327,7 @@ class _SignInScreenState extends State<SignInScreen> {
                           ),
                           const Spacer(),
 
-                          // Forgot Password text at bottom
+                          
                           Center(
                             child: Padding(
                               padding: const EdgeInsets.only(
@@ -368,3 +368,4 @@ class _SignInScreenState extends State<SignInScreen> {
     );
   }
 }
+

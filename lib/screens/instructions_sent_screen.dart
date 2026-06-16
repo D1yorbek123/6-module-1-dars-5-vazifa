@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'mock_email_screen.dart';
 
 class InstructionsSentScreen extends StatelessWidget {
@@ -16,7 +16,7 @@ class InstructionsSentScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const SizedBox(height: 20),
-              // Back Button
+              
               GestureDetector(
                 onTap: () => Navigator.pop(context),
                 child: const Row(
@@ -41,7 +41,6 @@ class InstructionsSentScreen extends StatelessWidget {
               ),
               const Spacer(flex: 2),
 
-              // Mini Blobs Graphic in center
               Center(
                 child: CustomPaint(
                   size: const Size(160, 120),
@@ -50,7 +49,7 @@ class InstructionsSentScreen extends StatelessWidget {
               ),
               const SizedBox(height: 48),
 
-              // Title
+              
               const Center(
                 child: Text(
                   'Instructions sent!',
@@ -63,7 +62,7 @@ class InstructionsSentScreen extends StatelessWidget {
               ),
               const SizedBox(height: 16),
 
-              // Subtitle description
+              
               const Center(
                 child: Padding(
                   padding: EdgeInsets.symmetric(horizontal: 8),
@@ -81,7 +80,7 @@ class InstructionsSentScreen extends StatelessWidget {
               ),
               const Spacer(flex: 3),
 
-              // Go to Email Button
+              
               SizedBox(
                 width: double.infinity,
                 height: 56,
@@ -123,7 +122,7 @@ class InstructionsSentScreen extends StatelessWidget {
 class _MiniBlobPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
-    // 1. Light peach blob in background
+    
     final peachPaint = Paint()..color = const Color(0xFFF5D0B5).withOpacity(0.6);
     final peachPath = Path()
       ..moveTo(size.width * 0.2, size.height * 0.4)
@@ -140,7 +139,7 @@ class _MiniBlobPainter extends CustomPainter {
       ..close();
     canvas.drawPath(peachPath, peachPaint);
 
-    // 2. Yellow blob on the right
+    
     final yellowPaint = Paint()..color = const Color(0xFFE8A838);
     final yellowPath = Path()
       ..moveTo(size.width * 0.55, size.height * 0.4)
@@ -157,7 +156,7 @@ class _MiniBlobPainter extends CustomPainter {
       ..close();
     canvas.drawPath(yellowPath, yellowPaint);
 
-    // 3. Orange blob in the middle/left
+    
     final orangePaint = Paint()..color = const Color(0xFFEF6C4A);
     final orangePath = Path()
       ..moveTo(size.width * 0.3, size.height * 0.5)
@@ -178,3 +177,4 @@ class _MiniBlobPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
+

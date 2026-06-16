@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'reset_success_screen.dart';
 
 class NewPasswordScreen extends StatefulWidget {
@@ -55,7 +55,7 @@ class _NewPasswordScreenState extends State<NewPasswordScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           const SizedBox(height: 80),
-                          // Title
+                          
                           const Text(
                             'New Password',
                             style: TextStyle(
@@ -66,7 +66,7 @@ class _NewPasswordScreenState extends State<NewPasswordScreen> {
                           ),
                           const SizedBox(height: 50),
 
-                          // New Password Field
+                          
                           const Text(
                             'New Password',
                             style: TextStyle(
@@ -127,7 +127,7 @@ class _NewPasswordScreenState extends State<NewPasswordScreen> {
                           ),
                           const SizedBox(height: 36),
 
-                          // Confirm Password Field
+                          
                           const Text(
                             'Confirm Password',
                             style: TextStyle(
@@ -188,7 +188,7 @@ class _NewPasswordScreenState extends State<NewPasswordScreen> {
                           ),
                           const SizedBox(height: 48),
 
-                          // Save Button
+                          
                           SizedBox(
                             width: double.infinity,
                             height: 56,
@@ -226,3 +226,4 @@ class _NewPasswordScreenState extends State<NewPasswordScreen> {
     );
   }
 }
+

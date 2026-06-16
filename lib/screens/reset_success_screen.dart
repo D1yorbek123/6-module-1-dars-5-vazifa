@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'sign_in_screen.dart';
 
 class ResetSuccessScreen extends StatelessWidget {
@@ -15,7 +15,7 @@ class ResetSuccessScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               const SizedBox(height: 20),
-              // Back Button
+              
               GestureDetector(
                 onTap: () {
                   Navigator.pushAndRemoveUntil(
@@ -46,7 +46,7 @@ class ResetSuccessScreen extends StatelessWidget {
               ),
               const Spacer(flex: 3),
 
-              // Title
+              
               const Center(
                 child: Text(
                   'New Password',
@@ -59,7 +59,7 @@ class ResetSuccessScreen extends StatelessWidget {
               ),
               const SizedBox(height: 16),
 
-              // Subtitle description
+              
               const Center(
                 child: Padding(
                   padding: EdgeInsets.symmetric(horizontal: 16),
@@ -77,13 +77,13 @@ class ResetSuccessScreen extends StatelessWidget {
               ),
               const Spacer(flex: 4),
 
-              // Sign In Button
+              
               SizedBox(
                 width: double.infinity,
                 height: 56,
                 child: ElevatedButton(
                   onPressed: () {
-                    // Navigate to Sign In screen and clear history
+                    
                     Navigator.pushAndRemoveUntil(
                       context,
                       MaterialPageRoute(builder: (_) => const SignInScreen()),
@@ -115,3 +115,4 @@ class ResetSuccessScreen extends StatelessWidget {
     );
   }
 }
+

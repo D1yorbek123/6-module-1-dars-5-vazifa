@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'instructions_sent_screen.dart';
 
 class ForgotPasswordScreen extends StatefulWidget {
@@ -53,7 +53,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           const SizedBox(height: 20),
-                          // Back Button
+                          
                           GestureDetector(
                             onTap: () => Navigator.pop(context),
                             child: const Row(
@@ -78,7 +78,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                           ),
                           const SizedBox(height: 100),
 
-                          // Title & Description
+                          
                           const Center(
                             child: Text(
                               'Password Reset',
@@ -107,7 +107,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                           ),
                           const SizedBox(height: 60),
 
-                          // Email Field
+                          
                           const Text(
                             'Email',
                             style: TextStyle(
@@ -157,7 +157,7 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                           ),
                           const SizedBox(height: 48),
 
-                          // Send Button
+                          
                           SizedBox(
                             width: double.infinity,
                             height: 56,
@@ -195,3 +195,4 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
     );
   }
 }
+

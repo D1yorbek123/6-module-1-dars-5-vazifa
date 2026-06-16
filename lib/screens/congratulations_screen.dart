@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import '../models/cart.dart';
 
 class CongratulationsScreen extends StatefulWidget {
@@ -24,7 +24,7 @@ class _CongratulationsScreenState extends State<CongratulationsScreen> {
       backgroundColor: const Color(0xFFFBE8DB),
       body: Stack(
         children: [
-          // Background blobs
+          
           CustomPaint(
             size: size,
             painter: _BlobPainter(),
@@ -35,7 +35,7 @@ class _CongratulationsScreenState extends State<CongratulationsScreen> {
               child: Column(
                 children: [
                   const Spacer(flex: 3),
-                  // Celebration messages
+                  
                   const Text(
                     'Congratulations',
                     textAlign: TextAlign.center,
@@ -61,13 +61,13 @@ class _CongratulationsScreenState extends State<CongratulationsScreen> {
                   ),
                   const Spacer(flex: 4),
 
-                  // Bottom Button
+                  
                   SizedBox(
                     width: double.infinity,
                     height: 56,
                     child: ElevatedButton(
                       onPressed: () {
-                        // Pop back to the catalog (which is the root screen)
+                        
                         Navigator.popUntil(context, (route) => route.isFirst);
                       },
                       style: ElevatedButton.styleFrom(
@@ -98,7 +98,7 @@ class _CongratulationsScreenState extends State<CongratulationsScreen> {
   }
 }
 
-// Re-using the blob painter from splash screen for design consistency
+
 class _BlobPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
@@ -162,3 +162,4 @@ class _BlobPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
+

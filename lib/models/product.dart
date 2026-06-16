@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 
 class Product {
   final String name;
@@ -76,3 +76,4 @@ class Product {
     ),
   ];
 }
+

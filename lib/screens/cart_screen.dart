@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import '../models/product.dart';
 import '../models/cart.dart';
 import 'shipping_address_screen.dart';
@@ -20,7 +20,7 @@ class CartScreen extends StatelessWidget {
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Header
+                
                 Padding(
                   padding: const EdgeInsets.only(left: 8, top: 8),
                   child: Row(
@@ -96,7 +96,7 @@ class CartScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 16),
 
-                // Main Content (Empty or List)
+                
                 Expanded(
                   child: items.isEmpty
                       ? const _EmptyCartView()
@@ -117,7 +117,7 @@ class CartScreen extends StatelessWidget {
                         ),
                 ),
 
-                // Checkout Footer
+                
                 if (items.isNotEmpty)
                   Padding(
                     padding: const EdgeInsets.all(24),
@@ -282,7 +282,7 @@ class _CartItemRow extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        // Image box
+        
         Container(
           width: 88,
           height: 88,
@@ -297,7 +297,7 @@ class _CartItemRow extends StatelessWidget {
           ),
         ),
         const SizedBox(width: 16),
-        // Details
+        
         Expanded(
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
@@ -313,7 +313,7 @@ class _CartItemRow extends StatelessWidget {
               const SizedBox(height: 12),
               Row(
                 children: [
-                  // Delete item button
+                  
                   GestureDetector(
                     onTap: () async {
                       final displayTitle = product.name.length > 20
@@ -430,7 +430,7 @@ class _CartItemRow extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 16),
-                  // Quantity
+                  
                   Text(
                     '$quantity',
                     style: const TextStyle(
@@ -440,7 +440,7 @@ class _CartItemRow extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 16),
-                  // Increase quantity button
+                  
                   GestureDetector(
                     onTap: () {
                       CartManager.instance.addItem(product);
@@ -460,7 +460,7 @@ class _CartItemRow extends StatelessWidget {
                     ),
                   ),
                   const Spacer(),
-                  // Price
+                  
                   Text(
                     '\$${(product.price * quantity).toStringAsFixed(0)}',
                     style: const TextStyle(
@@ -552,14 +552,14 @@ class _ShoppingCartPainter extends CustomPainter {
       ..strokeWidth = 2.0;
 
     final basketPath = Path()
-      ..moveTo(size.width * 0.25, size.height * 0.3) // top back
-      ..lineTo(size.width * 0.7, size.height * 0.3)  // top front
-      ..lineTo(size.width * 0.62, size.height * 0.6) // bottom front
-      ..lineTo(size.width * 0.32, size.height * 0.6) // bottom back
+      ..moveTo(size.width * 0.25, size.height * 0.3) 
+      ..lineTo(size.width * 0.7, size.height * 0.3)  
+      ..lineTo(size.width * 0.62, size.height * 0.6) 
+      ..lineTo(size.width * 0.32, size.height * 0.6) 
       ..close();
     canvas.drawPath(basketPath, paint);
 
-    // Vertical grid lines
+    
     canvas.drawLine(Offset(size.width * 0.35, size.height * 0.3),
         Offset(size.width * 0.4, size.height * 0.6), paint);
     canvas.drawLine(Offset(size.width * 0.48, size.height * 0.3),
@@ -567,20 +567,20 @@ class _ShoppingCartPainter extends CustomPainter {
     canvas.drawLine(Offset(size.width * 0.58, size.height * 0.3),
         Offset(size.width * 0.55, size.height * 0.6), paint);
 
-    // Horizontal grid lines
+    
     canvas.drawLine(Offset(size.width * 0.27, size.height * 0.4),
         Offset(size.width * 0.68, size.height * 0.4), paint);
     canvas.drawLine(Offset(size.width * 0.3, size.height * 0.5),
         Offset(size.width * 0.64, size.height * 0.5), paint);
 
-    // Handle
+    
     final handlePath = Path()
       ..moveTo(size.width * 0.25, size.height * 0.3)
       ..lineTo(size.width * 0.18, size.height * 0.25)
       ..lineTo(size.width * 0.12, size.height * 0.25);
     canvas.drawPath(handlePath, paint);
 
-    // Frame/Legs
+    
     final legsPath = Path()
       ..moveTo(size.width * 0.32, size.height * 0.6)
       ..lineTo(size.width * 0.35, size.height * 0.75)
@@ -589,7 +589,7 @@ class _ShoppingCartPainter extends CustomPainter {
       ..lineTo(size.width * 0.62, size.height * 0.75);
     canvas.drawPath(legsPath, paint);
 
-    // Wheels
+    
     final wheelPaint = Paint()
       ..color = Colors.grey[700]!
       ..style = PaintingStyle.fill;
@@ -612,3 +612,4 @@ class _ShoppingCartPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
+

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 
 class GlassmorphismColors extends ThemeExtension<GlassmorphismColors> {
   final Color glass;
@@ -175,3 +175,4 @@ class AppTheme {
     extensions: const [glassmorphismColors],
   );
 }
+

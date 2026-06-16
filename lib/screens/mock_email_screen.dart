@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'new_password_screen.dart';
 
 class MockEmailScreen extends StatelessWidget {
@@ -42,7 +42,7 @@ class MockEmailScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // Subject row
+              
               Row(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
@@ -55,14 +55,14 @@ class MockEmailScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 8),
-                  // Yellow Chevron Badge
+                  
                   Icon(
                     Icons.play_arrow,
                     color: Colors.amber[700],
                     size: 16,
                   ),
                   const SizedBox(width: 6),
-                  // Inbox Badge
+                  
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
                     decoration: BoxDecoration(
@@ -87,10 +87,10 @@ class MockEmailScreen extends StatelessWidget {
               ),
               const SizedBox(height: 16),
 
-              // Sender profile block
+              
               Row(
                 children: [
-                  // Orange avatar
+                  
                   CircleAvatar(
                     radius: 20,
                     backgroundColor: const Color(0xFFEF6C4A),
@@ -104,7 +104,7 @@ class MockEmailScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 12),
-                  // Sender Info
+                  
                   Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
@@ -163,7 +163,7 @@ class MockEmailScreen extends StatelessWidget {
               ),
               const SizedBox(height: 48),
 
-              // Email content body
+              
               const Text(
                 'Reset your Shopin\npassword',
                 style: TextStyle(
@@ -258,7 +258,7 @@ class MockEmailScreen extends StatelessWidget {
               ),
               const SizedBox(height: 48),
 
-              // Reset Password Button inside email
+              
               SizedBox(
                 height: 48,
                 child: ElevatedButton(
@@ -296,3 +296,4 @@ class MockEmailScreen extends StatelessWidget {
     );
   }
 }
+

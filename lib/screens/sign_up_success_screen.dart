@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'sign_in_screen.dart';
 
 class SignUpSuccessScreen extends StatelessWidget {
@@ -12,7 +12,7 @@ class SignUpSuccessScreen extends StatelessWidget {
       backgroundColor: const Color(0xFFFBE8DB),
       body: Stack(
         children: [
-          // Background blobs for visual consistency
+          
           CustomPaint(
             size: size,
             painter: _BlobPainter(),
@@ -23,7 +23,7 @@ class SignUpSuccessScreen extends StatelessWidget {
               child: Column(
                 children: [
                   const Spacer(flex: 3),
-                  // Title
+                  
                   const Text(
                     'Congratulations',
                     textAlign: TextAlign.center,
@@ -34,7 +34,7 @@ class SignUpSuccessScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 16),
-                  // Subtitle
+                  
                   const Padding(
                     padding: EdgeInsets.symmetric(horizontal: 16),
                     child: Text(
@@ -50,13 +50,13 @@ class SignUpSuccessScreen extends StatelessWidget {
                   ),
                   const Spacer(flex: 4),
 
-                  // Sign In button (bottom)
+                  
                   SizedBox(
                     width: double.infinity,
                     height: 56,
                     child: ElevatedButton(
                       onPressed: () {
-                        // Clear stack and go back to Sign In
+                        
                         Navigator.pushAndRemoveUntil(
                           context,
                           MaterialPageRoute(builder: (_) => const SignInScreen()),
@@ -154,3 +154,4 @@ class _BlobPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
+

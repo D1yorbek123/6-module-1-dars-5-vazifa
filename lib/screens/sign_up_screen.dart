@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'sign_up_success_screen.dart';
 
 class SignUpScreen extends StatefulWidget {
@@ -28,7 +28,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
 
   void _handleSignUp() {
     if (_formKey.currentState!.validate()) {
-      // Mock account creation success message
+      
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: const Row(
@@ -46,7 +46,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
         ),
       );
 
-      // Navigate to success screen
+      
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (_) => const SignUpSuccessScreen()),
@@ -76,7 +76,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           const SizedBox(height: 50),
-                          // Title
+                          
                           const Text(
                             'Sign Up',
                             style: TextStyle(
@@ -88,7 +88,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                           const SizedBox(height: 40),
 
-                          // Name Field
+                          
                           const Text(
                             'Name',
                             style: TextStyle(
@@ -136,7 +136,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                           const SizedBox(height: 28),
 
-                          // Email Field
+                          
                           const Text(
                             'Email',
                             style: TextStyle(
@@ -186,7 +186,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                           const SizedBox(height: 28),
 
-                          // Password Field
+                          
                           const Text(
                             'Password',
                             style: TextStyle(
@@ -247,7 +247,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                           const SizedBox(height: 28),
 
-                          // Confirm Password Field
+                          
                           const Text(
                             'Confirm password',
                             style: TextStyle(
@@ -308,7 +308,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                           const SizedBox(height: 48),
 
-                          // Sign Up Button
+                          
                           SizedBox(
                             width: double.infinity,
                             height: 56,
@@ -333,7 +333,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           ),
                           const SizedBox(height: 24),
 
-                          // Navigation to Sign In
+                          
                           Row(
                             mainAxisAlignment: MainAxisAlignment.center,
                             children: [
@@ -346,8 +346,8 @@ class _SignUpScreenState extends State<SignUpScreen> {
                               ),
                               GestureDetector(
                                 onTap: () {
-                                  // Since we pushed SignUpScreen from SignInScreen, we pop back.
-                                  // If we can't pop, we replace navigation.
+                                  
+                                  
                                   if (Navigator.canPop(context)) {
                                     Navigator.pop(context);
                                   } else {
@@ -379,3 +379,4 @@ class _SignUpScreenState extends State<SignUpScreen> {
     );
   }
 }
+

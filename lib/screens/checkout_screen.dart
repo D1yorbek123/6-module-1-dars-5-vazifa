@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import '../models/cart.dart';
 import '../models/checkout_manager.dart';
 import 'congratulations_screen.dart';
@@ -20,7 +20,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Back Button Row
+                
                 Padding(
                   padding: const EdgeInsets.only(left: 8, top: 8),
                   child: TextButton.icon(
@@ -41,7 +41,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                   ),
                 ),
 
-                // Screen Title
+                
                 const Padding(
                   padding: EdgeInsets.symmetric(horizontal: 24),
                   child: Text(
@@ -55,14 +55,14 @@ class CheckoutSummaryScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 24),
 
-                // Summary Content Area
+                
                 Expanded(
                   child: SingleChildScrollView(
                     padding: const EdgeInsets.symmetric(horizontal: 24),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        // Shipping Address Section
+                        
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
@@ -76,7 +76,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                             ),
                             TextButton(
                               onPressed: () {
-                                // Navigate back to Address screen (pop until there or push)
+                                
                                 Navigator.pop(context);
                                 Navigator.pop(context);
                               },
@@ -104,7 +104,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                         const SizedBox(height: 16),
                         const Divider(color: Color(0xFFF0F0F0), height: 32),
 
-                        // Payment Section
+                        
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
@@ -118,7 +118,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                             ),
                             TextButton(
                               onPressed: () {
-                                // Navigate back to Payment Screen
+                                
                                 Navigator.pop(context);
                               },
                               child: const Text(
@@ -136,7 +136,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                         Row(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            // Card Type Logo Box
+                            
                             Container(
                               width: 64,
                               height: 44,
@@ -149,7 +149,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                               child: _buildMiniCardLogo(checkout.paymentType),
                             ),
                             const SizedBox(width: 16),
-                            // Card details
+                            
                             Expanded(
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -188,7 +188,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                         const SizedBox(height: 16),
                         const Divider(color: Color(0xFFF0F0F0), height: 32),
 
-                        // Review Products Section
+                        
                         const Text(
                           'Review Products',
                           style: TextStyle(
@@ -224,7 +224,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                   ),
                 ),
 
-                // Place Order Footer Button
+                
                 Padding(
                   padding: const EdgeInsets.all(24),
                   child: SizedBox(
@@ -232,7 +232,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
                     height: 64,
                     child: ElevatedButton(
                       onPressed: () {
-                        // Navigate to Congratulations screen
+                        
                         Navigator.pushAndRemoveUntil(
                           context,
                           MaterialPageRoute(
@@ -326,7 +326,7 @@ class CheckoutSummaryScreen extends StatelessWidget {
         ),
       );
     } else {
-      // PayPal
+      
       return Center(
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -355,3 +355,4 @@ class CheckoutSummaryScreen extends StatelessWidget {
     }
   }
 }
+

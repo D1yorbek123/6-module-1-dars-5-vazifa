@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import '../models/product.dart';
 import '../theme/neumorphic_container.dart';
 import 'product_detail_screen.dart';
@@ -254,3 +254,4 @@ class _ProductCard extends StatelessWidget {
     );
   }
 }
+

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import '../models/product.dart';
 import 'reviews_screen.dart';
 import '../models/cart.dart';
@@ -285,3 +285,4 @@ class ProductDetailScreen extends StatelessWidget {
     );
   }
 }
+
